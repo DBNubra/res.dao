@@ -1,0 +1,4 @@
+RewhiteEngine ON
+RewhiteCond %{REQUEST_FILENAME}!-f
+RewhiteCond %{REQUEST_FILENAME}!-d
+REWHITERule ^(.*)$ index.php
